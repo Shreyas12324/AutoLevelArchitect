@@ -1,0 +1,28 @@
+# Python standard ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Redundant project files
+app.py
+test_script.py
+AI_handoff.md
+context.md
+levels_log.json
+data/
+agents/
+utils/
+evaluator/
+generator/
+level_improver.py
+auto_solver.py
+
+# User-requested ignores
+assets/
+.env
